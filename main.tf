@@ -8,4 +8,8 @@ terraform {
 
 resource "terraform_data" "hello" {
   input = "hello from git"
+  
+    provisioner "local-exec" {
+    command = "sleep 60"
+  }
 }
