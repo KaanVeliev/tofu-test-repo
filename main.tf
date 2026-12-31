@@ -11,11 +11,11 @@ variable "project_id" {
 }
 
 provider "stackit" {
-  default_region                = "eu01"
-  objectstorage_custom_endpoint = "https://object-storage.api.qa.stackit.cloud"
+  default_region       = "eu01"
+  iaas_custom_endpoint = "https://iaas.api.qa.stackit.cloud"
 }
 
-resource "stackit_objectstorage_bucket" "demo" {
+resource "stackit_network" "demo" {
   project_id = var.project_id
-  name       = "kaan-im-demo-1"
+  name       = "kaan-im-demo"
 }
